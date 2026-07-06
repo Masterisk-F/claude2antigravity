@@ -1,0 +1,29 @@
+{
+  "name": "claude2antigravity",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Claude Messages API proxy for Antigravity Language Server",
+  "scripts": {
+    "dev": "tsx watch server/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "antigravity-client": "github:jkfujinami/antigravity-client"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  },
+  "allowScripts": {
+    "github:jkfujinami/antigravity-client#9bf1d415f8ba2390a87f2c58309ff6d74388ebd6": true
+  }
+}
